@@ -9,6 +9,7 @@
 <summary>Ace Combat - Assault Horizon Legacy+</summary>
 <br>
 
+<a href="test.com" rel="nofollow">Ace Combat - Assault Horizon Legacy+ (EUR)</a>
 * [Ace Combat - Assault Horizon Legacy+ (EUR)](test.com)
 * [Ace Combat - Assault Horizon Legacy+ (USA)](asdasd)
 </details>

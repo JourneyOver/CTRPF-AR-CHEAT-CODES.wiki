@@ -5,11 +5,12 @@
 * [3D Altered Beast (EUR)](test.com2)
 
 ## A
+
 <details>
 <summary>Ace Combat - Assault Horizon Legacy+</summary>
 <br>
 
-<a href="test.com" rel="nofollow">Ace Combat - Assault Horizon Legacy+ (EUR)</a>
+<p> <a href="test.com" rel="_nofollow">Ace Combat - Assault Horizon Legacy+ (EUR)</a> </p>
 * [Ace Combat - Assault Horizon Legacy+ (EUR)](test.com)
 * [Ace Combat - Assault Horizon Legacy+ (USA)](asdasd)
 </details>
@@ -21,3 +22,5 @@
 * [Ace Combat - Assault Horizon Legacy+ (EUR)](ggg)
 * [Ace Combat - Assault Horizon Legacy+ (USA)](asdasd)
 </details>
+
+
